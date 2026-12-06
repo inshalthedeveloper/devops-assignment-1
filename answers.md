@@ -1,9 +1,9 @@
   DevOps Assignment 1
 
 
-  Name:   Your Name
+  Name:   Inshal Ahmed Khan
   Course:   Development and Operations
-  Covers:   Classes 1 to 3
+  SID: 65466
 
 
 
@@ -608,7 +608,7 @@ c:\Users\POS\Desktop\devops\image-4.png
   `git commit -m "... Closes  ISSUE-NUMBER"`   Commits with the keyword that closes the issue.  
   `git push`   Uploads to `main`; GitHub then closes the issue automatically.  
 
-  Closed issue link:   PASTE LINK
+  Closed issue link:   [PASTE LINK](https://github.com/inshalthedeveloper/devops-assignment-1/issues/1)
 
 ---
 
